@@ -1,0 +1,1994 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#"
+     xml:base="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#actsIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#actsIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#createdBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#createdBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasActor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasActor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleCreator -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleCreator">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleWork -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleWork">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isShowrunnerOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isShowrunnerOf">
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releasedDuring -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releasedDuring">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Award"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#numberOfSeasons -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#numberOfSeasons">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#runtimeMinutes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#runtimeMinutes">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Al_Pacino -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Al_Pacino">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#New_Hollywood"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#actsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#The_Godfather"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Film -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Film">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Film"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleCreator"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Hayao_Miyazaki"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Spirited_Away"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Series -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Series">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Series"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleCreator"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Tetsuro_Araki"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Death_Note"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Series"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Anime -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Anime">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Film"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Series"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                        <owl:hasValue>Japan</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Award -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Award">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#James_Cameron"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Quentin_Tarantino"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Pulp_Fiction"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Titanic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>1980-1999.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era_Work">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1980</xsd:minInclusive>
+                                    </rdf:Description>
+                                    <rdf:Description>
+                                        <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</xsd:maxExclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Work_by_Era"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releasedDuring"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Breaking_Bad -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Breaking_Bad">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#createdBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Vince_Gilligan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasActor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Bryan_Cranston"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Crime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Drama"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Series"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#createdBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Vince_Gilligan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Series"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Sony_Pictures_Television"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Primetime_Emmy_Award"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                <owl:hasValue>USA</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#numberOfSeasons"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Bryan_Cranston -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Bryan_Cranston">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#actsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Breaking_Bad"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Series"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Streaming_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Inception"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Interstellar"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Classic_Cinema -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Classic_Cinema">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema"/>
+        <rdfs:comment>Before 1980.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Classic_Cinema_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Classic_Cinema_Work">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1980</xsd:maxExclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Work_by_Era"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releasedDuring"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Classic_Cinema"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era"/>
+        <rdfs:comment>1980 and later.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema_Work">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1980</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Work_by_Era"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releasedDuring"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Crime -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Crime">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Death_Note -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Death_Note">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Tetsuro_Araki"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Fantasy"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Thriller"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Series"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Tetsuro_Araki"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Series"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Madhouse"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                <owl:hasValue>Japan</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#numberOfSeasons"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2006</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Hayao_Miyazaki"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Tetsuro_Araki"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Vince_Gilligan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Breaking_Bad"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Death_Note"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Inception"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Spirited_Away"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>2000-2012.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era_Work">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</xsd:minInclusive>
+                                    </rdf:Description>
+                                    <rdf:Description>
+                                        <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</xsd:maxExclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Work_by_Era"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releasedDuring"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Drama -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Drama">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Fantasy -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Fantasy">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Film -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Film">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Series"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Francis_Ford_Coppola -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Francis_Ford_Coppola">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#New_Hollywood"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#The_Godfather"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Hayao_Miyazaki -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Hayao_Miyazaki">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Spirited_Away"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Inception -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Inception">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasActor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Leonardo_DiCaprio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Science_Fiction"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Thriller"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Warner_Bros"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                <owl:hasValue>USA</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#runtimeMinutes"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">148</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Interstellar -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Interstellar">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasActor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Matthew_McConaughey"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Drama"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Science_Fiction"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Paramount_Pictures"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                <owl:hasValue>USA</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#runtimeMinutes"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">169</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#James_Cameron -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#James_Cameron">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Titanic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#John_Travolta -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#John_Travolta">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#actsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Pulp_Fiction"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Leonardo_DiCaprio -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Leonardo_DiCaprio">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#actsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Inception"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#actsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Titanic"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Film"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleCreator"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Francis_Ford_Coppola"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#The_Godfather"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Series -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Series">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Series"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleCreator"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Vince_Gilligan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasExampleWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Breaking_Bad"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Long_Running_Series -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Long_Running_Series">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Series"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#numberOfSeasons"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Matthew_McConaughey -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Matthew_McConaughey">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Actor"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Streaming_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#actsIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Interstellar"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#New_Hollywood -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#New_Hollywood">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Classic_Cinema"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Francis_Ford_Coppola"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#The_Godfather"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>1960-1979.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#New_Hollywood_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#New_Hollywood_Work">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1960</xsd:minInclusive>
+                                    </rdf:Description>
+                                    <rdf:Description>
+                                        <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1980</xsd:maxExclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Work_by_Era"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releasedDuring"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#New_Hollywood"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Nolan_Film -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Nolan_Film">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Oscar_Winner -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Oscar_Winner">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Pulp_Fiction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Pulp_Fiction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Quentin_Tarantino"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasActor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#John_Travolta"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Crime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Quentin_Tarantino"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Miramax"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                <owl:hasValue>USA</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1994</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#runtimeMinutes"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">154</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Quentin_Tarantino -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Quentin_Tarantino">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Pulp_Fiction"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Romance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Romance">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Science_Fiction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Science_Fiction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Series -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Series">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Spirited_Away -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Spirited_Away">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Hayao_Miyazaki"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Fantasy"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Hayao_Miyazaki"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio_Ghibli"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                <owl:hasValue>Japan</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2001</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#runtimeMinutes"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">125</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Streaming_Era -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Streaming_Era">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Contemporary_Cinema"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesPerson"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Christopher_Nolan"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#includesWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Interstellar"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>2013 and later.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Streaming_Era_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Streaming_Era_Work">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Work_by_Era"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releasedDuring"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Streaming_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Tetsuro_Araki -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Tetsuro_Araki">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Director"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isDirectorOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Death_Note"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Animated_Series"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#The_Godfather -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#The_Godfather">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Francis_Ford_Coppola"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasActor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Al_Pacino"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Crime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Drama"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Francis_Ford_Coppola"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Paramount_Pictures"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                <owl:hasValue>USA</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1972</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#runtimeMinutes"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">175</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Thriller -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Thriller">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Titanic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Titanic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#James_Cameron"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasActor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Leonardo_DiCaprio"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Drama"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Romance"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#directedBy"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#James_Cameron"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isOfType"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Film"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#producedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Paramount_Pictures"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#wonAward"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#countryOfOrigin"/>
+                <owl:hasValue>USA</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#releaseYear"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1997</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#runtimeMinutes"/>
+                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">194</owl:hasValue>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Vince_Gilligan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Vince_Gilligan">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#activeIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#isShowrunnerOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Breaking_Bad"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#madeWorkOfType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Live_Action_Series"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Work_by_Era -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Work_by_Era">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment>Defined classes: the reasoner sorts works into eras by releaseYear.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Academy_Award">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Award"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Primetime_Emmy_Award"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Madhouse -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Madhouse">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Miramax -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Miramax">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Paramount_Pictures -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Paramount_Pictures">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Primetime_Emmy_Award -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Primetime_Emmy_Award">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Award"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Sony_Pictures_Television -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Sony_Pictures_Television">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio_Ghibli -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio_Ghibli">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Warner_Bros -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Warner_Bros">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Award"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Cinema_Era"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Famous_Work"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Genre"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Person"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Type_of_Work"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Blockbuster_Era"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Digital_Era"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#New_Hollywood"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Streaming_Era"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Madhouse"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Miramax"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Paramount_Pictures"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Sony_Pictures_Television"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Studio_Ghibli"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#Warner_Bros"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
