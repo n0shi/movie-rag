@@ -1,0 +1,74 @@
+@prefix :     <http://www.semanticweb.org/ruslan/ontologies/2026/9/film-series-ontology#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Extension of film_series_ontology_small.owl (that file is loaded unchanged).
+# It adds the axioms needed to load thousands of real films as individuals and
+# lets the OWL RL reasoner derive facts instead of the ETL script writing them by hand.
+
+# ---------------------------------------------------------------------------------------
+# 1. Inverse properties. The original ontology has both directions but does not link them,
+#    so "Nolan isDirectorOf Inception" never follows from "Inception directedBy Nolan".
+# ---------------------------------------------------------------------------------------
+:isDirectorOf   owl:inverseOf :directedBy .
+:actsIn         owl:inverseOf :hasActor .
+:includesWork   owl:inverseOf :releasedDuring .
+:includesPerson owl:inverseOf :activeIn .
+
+# ---------------------------------------------------------------------------------------
+# 2. Property chains: derived relations.
+#    A person is active in an era if they directed / acted in a work released in that era.
+#    A person made a work of a type (live-action / animated) if they directed or acted in it.
+# ---------------------------------------------------------------------------------------
+:activeIn       owl:propertyChainAxiom ( :isDirectorOf :releasedDuring ) , ( :actsIn :releasedDuring ) .
+:madeWorkOfType owl:propertyChainAxiom ( :isDirectorOf :isOfType ) , ( :actsIn :isOfType ) .
+
+# Award categories belong to award families ("Best Cinematography" is part of the Academy Awards).
+# The chain makes "won a category" imply "won the family", which is what :Oscar_Winner checks
+# (wonAward hasValue :Academy_Award).
+:partOfAward a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:domain :Award ; rdfs:range :Award ;
+    rdfs:label "part of award" .
+:wonAward owl:propertyChainAxiom ( :wonAward :partOfAward ) .
+
+# ---------------------------------------------------------------------------------------
+# 3. Fix: Vince_Gilligan has no superclass in the original file.
+# ---------------------------------------------------------------------------------------
+:Vince_Gilligan rdfs:subClassOf :Person .
+
+# ---------------------------------------------------------------------------------------
+# 4. More genres. Sub-genres sit under the original genres, so a question about
+#    "crime films" also finds heist films (rdfs:subClassOf reasoning).
+# ---------------------------------------------------------------------------------------
+:Action      rdfs:subClassOf :Genre .
+:Adventure   rdfs:subClassOf :Genre .
+:Comedy      rdfs:subClassOf :Genre .
+:Horror      rdfs:subClassOf :Genre .
+:Mystery     rdfs:subClassOf :Genre .
+:War         rdfs:subClassOf :Genre .
+:Western     rdfs:subClassOf :Genre .
+:Musical     rdfs:subClassOf :Genre .
+:Biographical rdfs:subClassOf :Genre .
+:Family      rdfs:subClassOf :Genre .
+:Superhero   rdfs:subClassOf :Action .
+:Heist       rdfs:subClassOf :Crime .
+:Neo_Noir    rdfs:subClassOf :Crime .
+:Psychological_Thriller rdfs:subClassOf :Thriller .
+:Cyberpunk   rdfs:subClassOf :Science_Fiction .
+:Slasher     rdfs:subClassOf :Horror .
+:Romantic_Comedy rdfs:subClassOf :Romance , :Comedy .
+
+:Action a owl:Class . :Adventure a owl:Class . :Comedy a owl:Class . :Horror a owl:Class .
+:Mystery a owl:Class . :War a owl:Class . :Western a owl:Class . :Musical a owl:Class .
+:Biographical a owl:Class . :Family a owl:Class . :Superhero a owl:Class . :Heist a owl:Class .
+:Neo_Noir a owl:Class . :Psychological_Thriller a owl:Class . :Cyberpunk a owl:Class .
+:Slasher a owl:Class . :Romantic_Comedy a owl:Class .
+
+# ---------------------------------------------------------------------------------------
+# 5. Individuals for the type of work. isOfType points to an individual whose class is
+#    Live_Action_Film / Animated_Film; that is what the :Anime definition looks for.
+# ---------------------------------------------------------------------------------------
+:LiveActionFilmType a owl:NamedIndividual , :Live_Action_Film ; rdfs:label "live-action film" .
+:AnimatedFilmType   a owl:NamedIndividual , :Animated_Film ;    rdfs:label "animated film" .
