@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- The chat page. It sends the question to POST /api/chat and shows the answer,
+     the source documents and the knowledge-graph facts. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Movie RAG</title>
+<style>
+  body { font-family: sans-serif; max-width: 760px; margin: 0 auto; padding: 16px; }
+  .user { text-align: right; color: #555; margin-top: 24px; }   /* the user's question */
+  .answer { white-space: pre-wrap; margin: 8px 0; }             /* keep the line breaks of the answer */
+  details { margin: 4px 0; font-size: 14px; }                   /* the "Sources" / "Knowledge graph" boxes */
+  .source { display: flex; gap: 10px; margin: 8px 0; }         /* poster on the left, text on the right */
+  .source img { width: 50px; }
+  .inferred { color: #b26b00; }                                  /* facts added by the reasoner */
+  form { display: flex; gap: 8px; margin-top: 24px; }
+  input { flex: 1; padding: 8px; }
+</style>
+</head>
+<body>
+<h2>Movie RAG</h2>
+<p>Ask about films: plots, directors, actors, genres, eras, awards.
+   Example: <i>How does Titanic end?</i></p>
+
+<!-- questions and answers are added here -->
+<div id="chat"></div>
+
+<form id="form">
+  <input id="question" placeholder="Ask about a movie..." autofocus>
+  <button>Send</button>
+</form>
+
+<script>
+const chat = document.getElementById("chat");
+const history = [];  // previous turns, so follow-up questions ("and who starred in it?") work
+
+// Make text safe to put into HTML (a title with "<" must not break the page)
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+
+// Show one answer: the text, then two boxes that open on click
+function showAnswer(box, r) {
+  // the documents found by the search: poster, title (link to Wikipedia), start of the text
+  const sources = r.sources.map((s, i) => `
+    <div class="source">
+      ${s.poster ? `<img src="${esc(s.poster)}">` : ""}
+      <div><b>[${i + 1}] <a href="${esc(s.url)}" target="_blank">${esc(s.title)}</a></b> (${s.year}, ${s.section})<br>
+           ${esc(s.text.slice(0, 300))}...</div>
+    </div>`).join("");
+  // the facts from the knowledge graph; the ones derived by the reasoner are marked
+  const facts = r.facts.map(f =>
+    `<li>${esc(f.text)} ${f.inferred ? '<span class="inferred">(inferred)</span>' : ""}</li>`).join("");
+
+  box.innerHTML = `
+    <div class="answer">${esc(r.answer)}</div>
+    <details><summary>Sources (${r.sources.length})</summary>${sources}</details>
+    <details><summary>Knowledge graph (${r.facts.length} facts)</summary>
+      <ul>${facts}</ul>${r.sparql ? `<pre>${esc(r.sparql)}</pre>` : ""}</details>`;
+}
+
+// When the form is sent: show the question, ask the server, show the answer
+document.getElementById("form").onsubmit = async event => {
+  event.preventDefault();  // do not reload the page
+  const input = document.getElementById("question");
+  const question = input.value.trim();
+  if (!question) return;
+  input.value = "";
+
+  chat.insertAdjacentHTML("beforeend", `<div class="user">${esc(question)}</div>`);
+  const box = document.createElement("div");
+  box.textContent = "Thinking...";
+  chat.appendChild(box);
+
+  try {
+    const res = await fetch("/api/chat", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({question, history: history.slice(-4)}),  // the last 2 questions + answers
+    });
+    const r = await res.json();
+    showAnswer(box, r);
+    history.push({role: "user", content: question}, {role: "assistant", content: r.answer});
+  } catch (err) {
+    box.textContent = "Error: " + err;
+  }
+};
+</script>
+</body>
+</html>
